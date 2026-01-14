@@ -1,0 +1,162 @@
+[
+  {
+    "id": 1,
+    "name": "Wireless Headphones",
+    "price": 99.99,
+    "category": "Electronics",
+    "image": "/images/headphones.jpg",
+    "rating": 4.5
+  },
+  {
+    "id": 2,
+    "name": "Smart Watch",
+    "price": 149.99,
+    "category": "Electronics",
+    "image": "/images/smartwatch.jpg",
+    "rating": 4.2
+  },
+  {
+    "id": 3,
+    "name": "Running Shoes",
+    "price": 79.99,
+    "category": "Fashion",
+    "image": "/images/shoes.jpg",
+    "rating": 4.6
+  },
+  {
+    "id": 4,
+    "name": "Backpack",
+    "price": 49.99,
+    "category": "Accessories",
+    "image": "/images/backpack.jpg",
+    "rating": 4.3
+  },
+  {
+    "id": 5,
+    "name": "Bluetooth Speaker",
+    "price": 59.99,
+    "category": "Electronics",
+    "image": "/images/speaker.jpg",
+    "rating": 4.4
+  },
+  {
+    "id": 6,
+    "name": "Sunglasses",
+    "price": 29.99,
+    "category": "Fashion",
+    "image": "/images/sunglasses.jpg",
+    "rating": 4.1
+  },
+  {
+    "id": 7,
+    "name": "Laptop Stand",
+    "price": 39.99,
+    "category": "Office",
+    "image": "/images/laptop-stand.jpg",
+    "rating": 4.7
+  },
+  {
+    "id": 8,
+    "name": "Mechanical Keyboard",
+    "price": 89.99,
+    "category": "Electronics",
+    "image": "/images/keyboard.jpg",
+    "rating": 4.8
+  },
+  {
+    "id": 9,
+    "name": "Gaming Mouse",
+    "price": 49.99,
+    "category": "Electronics",
+    "image": "/images/mouse.jpg",
+    "rating": 4.6
+  },
+  {
+    "id": 10,
+    "name": "Desk Lamp",
+    "price": 34.99,
+    "category": "Home",
+    "image": "/images/lamp.jpg",
+    "rating": 4.2
+  },
+  {
+    "id": 11,
+    "name": "Coffee Mug",
+    "price": 14.99,
+    "category": "Home",
+    "image": "/images/mug.jpg",
+    "rating": 4.0
+  },
+  {
+    "id": 12,
+    "name": "Water Bottle",
+    "price": 19.99,
+    "category": "Fitness",
+    "image": "/images/bottle.jpg",
+    "rating": 4.5
+  },
+  {
+    "id": 13,
+    "name": "Yoga Mat",
+    "price": 24.99,
+    "category": "Fitness",
+    "image": "/images/yoga-mat.jpg",
+    "rating": 4.6
+  },
+  {
+    "id": 14,
+    "name": "T-Shirt",
+    "price": 22.99,
+    "category": "Fashion",
+    "image": "/images/tshirt.jpg",
+    "rating": 4.1
+  },
+  {
+    "id": 15,
+    "name": "Jeans",
+    "price": 54.99,
+    "category": "Fashion",
+    "image": "/images/jeans.jpg",
+    "rating": 4.3
+  },
+  {
+    "id": 16,
+    "name": "Office Chair",
+    "price": 199.99,
+    "category": "Office",
+    "image": "/images/chair.jpg",
+    "rating": 4.7
+  },
+  {
+    "id": 17,
+    "name": "Wall Clock",
+    "price": 27.99,
+    "category": "Home",
+    "image": "/images/clock.jpg",
+    "rating": 4.2
+  },
+  {
+    "id": 18,
+    "name": "Wireless Charger",
+    "price": 29.99,
+    "category": "Electronics",
+    "image": "/images/charger.jpg",
+    "rating": 4.4
+  },
+  {
+    "id": 19,
+    "name": "Power Bank",
+    "price": 39.99,
+    "category": "Electronics",
+    "image": "/images/powerbank.jpg",
+    "rating": 4.5
+  },
+  {
+    "id": 20,
+    "name": "Earbuds Case",
+    "price": 12.99,
+    "category": "Accessories",
+    "image": "/images/earbuds-case.jpg",
+    "rating": 4.0
+  }
+]
