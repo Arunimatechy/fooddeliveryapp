@@ -1,16 +1,58 @@
-# React + Vite
+# React Food Ordering / E-commerce App 🍔🛒
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A full-featured **React e-commerce / food ordering app** with **user and admin functionality**, built with **React 18**, **Context API**, and **React Router**. Includes **cart management**, **admin product control**, and **theme support**.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## 🚀 Features
 
-## React Compiler
+**User:**
+- Browse and filter products by category
+- Add/remove items from cart
+- View cart and checkout
+- Login/logout functionality
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+**Admin:**
+- Login as admin
+- Add new products
+- View all orders
+- Admin-only protected routes
 
-## Expanding the ESLint configuration
+**Shared / Tech:**
+- Context API for global state management
+- React Router DOM for navigation
+- React Hot Toast for notifications
+- Lucide React icons
+- Optional Tailwind CSS styling
+- Persistent user/cart data using `localStorage`
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+---
+src/
+├─ Components/ # Reusable UI elements (Navbar, Card)
+├─ Pages/ # All pages (Home, Cart, Login, AdminDashboard)
+├─ Context/ # State management (User, Cart, Product, Theme)
+├─ App.jsx # Main routes
+└─ main.jsx # React entry point with Providers
+🎯 Usage
+
+User:
+
+Login as user
+
+Browse products
+
+Add products to cart
+
+Checkout
+
+Admin:
+
+Login as admin
+
+Access admin dashboard
+
+Add products and view orders
+
+Admin routes are protected
+## 🗂️ Project Structure
+
